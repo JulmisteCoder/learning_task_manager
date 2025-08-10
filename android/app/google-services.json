@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "290507284591",
+    "project_id": "learning-task-manager",
+    "storage_bucket": "learning-task-manager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:290507284591:android:45bbecb998726a41b0ed9a",
+        "android_client_info": {
+          "package_name": "com.example.learning_task_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNX-fl90mp-xMMLwD_-jStXPu57YL6yjA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
